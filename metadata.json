@@ -1,0 +1,5 @@
+{
+  "name": "Messenger Bot Architect",
+  "description": "A visual flow builder and PHP backend generator for creating Facebook Messenger bots.",
+  "requestFramePermissions": []
+}
